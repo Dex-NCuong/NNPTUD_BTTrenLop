@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Sản Phẩm</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🛍️ Quản Lý Sản Phẩm</h1>
+            <p class="subtitle">Danh sách sản phẩm từ Platzi Fake Store API</p>
+        </header>
+
+        <!-- Controls Section -->
+        <div class="controls">
+            <!-- Search -->
+            <div class="search-box">
+                <label for="searchInput">🔍 Tìm kiếm:</label>
+                <input type="text" id="searchInput" placeholder="Nhập tên sản phẩm..." />
+            </div>
+
+            <!-- Items per page -->
+            <div class="items-per-page">
+                <label for="itemsPerPage">📋 Hiển thị:</label>
+                <select id="itemsPerPage">
+                    <option value="5">5 sản phẩm</option>
+                    <option value="10" selected>10 sản phẩm</option>
+                    <option value="20">20 sản phẩm</option>
+                </select>
+            </div>
+
+            <!-- Sort buttons -->
+            <div class="sort-buttons">
+                <span class="sort-label">Sắp xếp:</span>
+                <button id="sortPriceAsc" class="btn-sort" title="Giá tăng dần">
+                    💰 Giá ↑
+                </button>
+                <button id="sortPriceDesc" class="btn-sort" title="Giá giảm dần">
+                    💰 Giá ↓
+                </button>
+                <button id="sortNameAsc" class="btn-sort" title="Tên A-Z">
+                    🔤 Tên A-Z
+                </button>
+                <button id="sortNameDesc" class="btn-sort" title="Tên Z-A">
+                    🔤 Tên Z-A
+                </button>
+            </div>
+        </div>
+
+        <!-- Loading indicator -->
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Đang tải dữ liệu...</p>
+        </div>
+
+        <!-- Products Table -->
+        <div class="table-container">
+            <table id="productsTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Hình ảnh</th>
+                        <th>Tên sản phẩm</th>
+                        <th>Giá</th>
+                        <th>Danh mục</th>
+                        <th>Mô tả</th>
+                    </tr>
+                </thead>
+                <tbody id="productsTableBody">
+                    <!-- Data will be inserted here -->
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination" id="pagination">
+            <!-- Pagination buttons will be inserted here -->
+        </div>
+
+        <!-- Info -->
+        <div class="info" id="info">
+            <!-- Showing info will be inserted here -->
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
